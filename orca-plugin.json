@@ -1,0 +1,35 @@
+{
+  "manifestVersion": 2,
+  "id": "orchestrator",
+  "name": "Orchestrator",
+  "version": "1.1.0",
+  "repository": "https://github.com/Carlos0902/orca-orchestrator",
+  "description": "Codex coordinator, weekly usage and per-project assistant binding.",
+  "engines": {
+    "orca": ">=1.4.259"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "orchestrator",
+        "title": "Orchestrator",
+        "icon": "blocks",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ],
+    "events": [
+      {
+        "on": "workspace.created"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    }
+  ]
+}

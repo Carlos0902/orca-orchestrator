@@ -1,0 +1,10 @@
+.orca/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+.env*
+runtime.json
+*.zip
+*.log

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orchestrator"
+  short_description: "Codex 主控，按周用量为每个项目固定 Flash 或 Gemini Helium"
+  default_prompt: "Use $orchestrator to plan in Codex, use the project's fixed assistant selected by weekly usage, and independently review and validate its work."
